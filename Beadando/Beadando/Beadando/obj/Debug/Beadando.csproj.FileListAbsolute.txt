@@ -1,0 +1,7 @@
+C:\Beadando\Beadando\Beadando\bin\Debug\Beadando.exe.config
+C:\Beadando\Beadando\Beadando\bin\Debug\Beadando.exe
+C:\Beadando\Beadando\Beadando\bin\Debug\Beadando.pdb
+C:\Beadando\Beadando\Beadando\obj\Debug\Beadando.csproj.AssemblyReference.cache
+C:\Beadando\Beadando\Beadando\obj\Debug\Beadando.csproj.CoreCompileInputs.cache
+C:\Beadando\Beadando\Beadando\obj\Debug\Beadando.exe
+C:\Beadando\Beadando\Beadando\obj\Debug\Beadando.pdb
